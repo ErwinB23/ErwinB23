@@ -1,13 +1,13 @@
 {
   "username": "ErwinB23",
-  "updated": "2026-12-26T16:53:49.529Z",
+  "updated": "2026-12-27T17:26:23.183Z",
   "publicRepos": 11,
   "originalRepos": 10,
   "followers": 2,
   "totalContributions": 179,
   "longestStreak": 4,
-  "from": "2025-12-21",
-  "to": "2026-12-26",
+  "from": "2025-12-28",
+  "to": "2026-12-27",
   "languages": {
     "JavaScript": 5861131,
     "TypeScript": 3505507,
@@ -20,41 +20,6 @@
     "TSQL": 41988
   },
   "days": [
-    {
-      "date": "2025-12-21",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-22",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-27",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-28",
       "count": 0,
@@ -1872,6 +1837,11 @@
     },
     {
       "date": "2026-12-26",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-27",
       "count": 0,
       "level": 0
     }
