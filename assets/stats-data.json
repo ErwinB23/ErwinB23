@@ -1,22 +1,20 @@
 {
   "username": "ErwinB23",
-  "updated": "2026-12-30T23:16:32.154Z",
-  "publicRepos": 11,
-  "originalRepos": 10,
+  "updated": "2026-12-31T18:53:04.827Z",
+  "publicRepos": 5,
+  "originalRepos": 5,
   "followers": 2,
-  "totalContributions": 179,
-  "longestStreak": 4,
+  "totalContributions": 101,
+  "longestStreak": 2,
   "from": "2025-12-28",
-  "to": "2026-12-30",
+  "to": "2026-12-31",
   "languages": {
-    "JavaScript": 5861131,
-    "TypeScript": 3505507,
-    "PLpgSQL": 1059734,
-    "Python": 107613,
+    "TypeScript": 2355914,
+    "JavaScript": 2918080,
+    "PLpgSQL": 759139,
     "PowerShell": 221334,
-    "HTML": 3493,
-    "Jupyter Notebook": 214246,
-    "CSS": 300916,
+    "HTML": 3190,
+    "CSS": 300836,
     "TSQL": 41988
   },
   "days": [
@@ -712,8 +710,8 @@
     },
     {
       "date": "2026-05-15",
-      "count": 3,
-      "level": 1
+      "count": 0,
+      "level": 0
     },
     {
       "date": "2026-05-16",
@@ -978,7 +976,7 @@
     {
       "date": "2026-07-07",
       "count": 2,
-      "level": 1
+      "level": 2
     },
     {
       "date": "2026-07-08",
@@ -1018,7 +1016,7 @@
     {
       "date": "2026-07-15",
       "count": 4,
-      "level": 1
+      "level": 3
     },
     {
       "date": "2026-07-16",
@@ -1028,7 +1026,7 @@
     {
       "date": "2026-07-17",
       "count": 4,
-      "level": 1
+      "level": 3
     },
     {
       "date": "2026-07-18",
@@ -1048,7 +1046,7 @@
     {
       "date": "2026-07-21",
       "count": 3,
-      "level": 1
+      "level": 2
     },
     {
       "date": "2026-07-22",
@@ -1132,23 +1130,23 @@
     },
     {
       "date": "2026-08-07",
-      "count": 8,
-      "level": 2
+      "count": 0,
+      "level": 0
     },
     {
       "date": "2026-08-08",
-      "count": 6,
-      "level": 2
+      "count": 0,
+      "level": 0
     },
     {
       "date": "2026-08-09",
-      "count": 2,
-      "level": 1
+      "count": 0,
+      "level": 0
     },
     {
       "date": "2026-08-10",
-      "count": 2,
-      "level": 1
+      "count": 0,
+      "level": 0
     },
     {
       "date": "2026-08-11",
@@ -1157,13 +1155,13 @@
     },
     {
       "date": "2026-08-12",
-      "count": 6,
-      "level": 2
+      "count": 0,
+      "level": 0
     },
     {
       "date": "2026-08-13",
-      "count": 4,
-      "level": 1
+      "count": 0,
+      "level": 0
     },
     {
       "date": "2026-08-14",
@@ -1172,8 +1170,8 @@
     },
     {
       "date": "2026-08-15",
-      "count": 12,
-      "level": 3
+      "count": 0,
+      "level": 0
     },
     {
       "date": "2026-08-16",
@@ -1197,18 +1195,18 @@
     },
     {
       "date": "2026-08-20",
-      "count": 2,
-      "level": 1
+      "count": 0,
+      "level": 0
     },
     {
       "date": "2026-08-21",
-      "count": 2,
-      "level": 1
+      "count": 0,
+      "level": 0
     },
     {
       "date": "2026-08-22",
-      "count": 4,
-      "level": 1
+      "count": 0,
+      "level": 0
     },
     {
       "date": "2026-08-23",
@@ -1307,8 +1305,8 @@
     },
     {
       "date": "2026-09-11",
-      "count": 6,
-      "level": 2
+      "count": 0,
+      "level": 0
     },
     {
       "date": "2026-09-12",
@@ -1332,17 +1330,17 @@
     },
     {
       "date": "2026-09-16",
-      "count": 2,
-      "level": 1
+      "count": 0,
+      "level": 0
     },
     {
       "date": "2026-09-17",
-      "count": 4,
-      "level": 1
+      "count": 0,
+      "level": 0
     },
     {
       "date": "2026-09-18",
-      "count": 17,
+      "count": 6,
       "level": 4
     },
     {
@@ -1377,8 +1375,8 @@
     },
     {
       "date": "2026-09-25",
-      "count": 1,
-      "level": 1
+      "count": 0,
+      "level": 0
     },
     {
       "date": "2026-09-26",
@@ -1407,7 +1405,7 @@
     },
     {
       "date": "2026-10-01",
-      "count": 3,
+      "count": 1,
       "level": 1
     },
     {
@@ -1482,8 +1480,8 @@
     },
     {
       "date": "2026-10-16",
-      "count": 1,
-      "level": 1
+      "count": 0,
+      "level": 0
     },
     {
       "date": "2026-10-17",
@@ -1683,7 +1681,7 @@
     {
       "date": "2026-11-25",
       "count": 2,
-      "level": 1
+      "level": 2
     },
     {
       "date": "2026-11-26",
@@ -1857,6 +1855,11 @@
     },
     {
       "date": "2026-12-30",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-31",
       "count": 0,
       "level": 0
     }
